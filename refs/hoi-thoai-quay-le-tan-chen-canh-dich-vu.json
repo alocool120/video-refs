@@ -1,0 +1,36 @@
+{
+ "name": "Hội thoại quầy lễ tân, chèn cảnh dịch vụ",
+ "summary": "Video dọc dạng hội thoại tự nhiên giữa nhân viên ngồi sau bàn và một người khách đứng sát ống kính, chỉ thấy lưng hoặc nửa người. Giữa cuộc nói chuyện có chèn vài cảnh quay thực tế về dịch vụ và không gian. Toàn bộ lời hiện thành phụ đề ngắn, không có lời bình riêng.",
+ "opening": "Mở bằng cảnh cận lưng người khách đi ngang sát ống kính, chữ hiện ngay là câu khen bất ngờ. Sau đó cắt sang nhân viên chắp tay cảm ơn, nét mặt vui, tạo cảm giác một cuộc trò chuyện đang diễn ra thật. Người xem tò mò muốn biết hai người đang nói gì.",
+ "voice": "Văn nói thân mật như hai người quen, xưng chị – em. Câu rất ngắn, đứt đoạn, có từ đệm, từ cảm thán và câu hỏi lại. Không dùng giọng quảng cáo.",
+ "titles": "Chỉ có phụ đề lời nói, không có tiêu đề riêng. Mỗi lần hiện khoảng 1 đến 4 từ, đổi liên tục theo nhịp nói, gần như phủ kín cả video. Chữ viết hoa, không dấu chấm câu.",
+ "ending": "Kết nhẹ bằng một câu đáp ngắn trong cuộc trò chuyện, cảnh dừng ở nhân viên đang nghe khách. Không thấy lời kêu gọi hay thông tin liên hệ rõ ràng.",
+ "flow": [
+  "Khách buông câu khen hoặc câu bắt chuyện ngay từ giây đầu",
+  "Nhân viên phản ứng vui vẻ, cảm ơn",
+  "Khách nói đã biết đến nơi này qua kênh nào",
+  "Nhân viên hỏi lại hoặc nói về tình trạng của khách",
+  "Chèn cảnh quay dịch vụ đang thực hiện để minh hoạ lời nói",
+  "Nhân viên giải thích kết quả hoặc lợi ích bằng ý ngắn",
+  "Chèn cảnh toàn cảnh không gian làm việc",
+  "Nhân viên giới thiệu những gì nằm trong gói dịch vụ, vừa nói vừa nhìn giấy tờ",
+  "Hỏi khách bước tiếp theo, khách đáp gọn rồi kết"
+ ],
+ "need": [
+  "Nhờ một người đóng vai khách đứng sát ống kính, quay từ phía sau lưng hoặc nửa người, đặt ở một bên khung hình dọc.",
+  "Quay nhân viên ngồi sau bàn có nền logo phía sau, nói chuyện tự nhiên với người ở ngoài khung, có cầm giấy tờ hoặc bút.",
+  "Chuẩn bị 2 đến 3 cảnh quay chèn: cận cảnh khách đang làm dịch vụ và toàn cảnh khu làm việc."
+ ],
+ "zoom": "khong",
+ "heads": "khong",
+ "dur": 43.17,
+ "shot": 3.08,
+ "look": {
+  "color": "#FFFFFF",
+  "box": "#000000",
+  "pos": "giua",
+  "size": "nho",
+  "upper": true,
+  "words": 3
+ }
+}
