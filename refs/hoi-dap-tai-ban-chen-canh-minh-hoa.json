@@ -1,0 +1,28 @@
+{
+ "name": "Hỏi đáp tại bàn, chèn cảnh minh hoạ",
+ "summary": "Người nói ngồi một chỗ, khung giữ nguyên gần suốt video, trả lời một người khác ngoài khung. Cứ vài giây lại cắt sang cảnh minh hoạ ngắn hoặc đổi cỡ khung rồi quay về người nói.",
+ "opening": "Mở bằng cảnh lưng người đứng sát ống kính, chưa lộ mặt, có phụ đề chạy ngay từ giây đầu. Khoảng 1,5 giây sau mới cắt sang người nói chính. Hình ban đầu gây tò mò, chưa nói rõ chủ đề, trong khoảng 3 giây.",
+ "ending": "Kết bằng câu hỏi về bước tiếp theo và một tiếng đáp rất ngắn, không có lời mời nhắn tin hay kêu gọi hành động rõ ràng, cảnh dừng lửng như đang giữa cuộc nói chuyện.",
+ "cuts": "Giữ người nói khoảng 3 giây rồi đổi một lần. Phần mở cắt nhanh hơn, khoảng 0,5 đến 1 giây mỗi cảnh. Cảnh minh hoạ cận cảnh hoặc toàn cảnh chèn khoảng 2 đến 3 giây khi nói đến kết quả hoặc nơi thực hiện, rồi quay lại người nói. Cỡ khung đổi giữa trung cảnh và gần hơn một chút, thỉnh thoảng có người thứ hai che một phần mép khung. Khổ dọc, người nói nằm giữa.",
+ "flow": [
+  "Mở: Đưa người xem vào giữa một cuộc trò chuyện đang diễn ra bằng câu khen hoặc lời chào ngắn, chưa nói chủ đề.",
+  "Mở: Người nói phản hồi lại, cảm ơn và tỏ vẻ vui, để người xem đoán chuyện sắp nói.",
+  "Thân: Người hỏi đặt câu hỏi hoặc nêu mối quan tâm, người nói đón lấy và bắt đầu trả lời.",
+  "Thân: Giải thích từng ý của câu trả lời, mỗi ý một vài câu ngắn, xen lẫn câu hỏi lại cho người đối diện.",
+  "Thân: Nêu kết quả hoặc lợi ích mà người xem quan tâm, rồi đưa thêm chi tiết bên trong.",
+  "Kết: Chuyển sang hỏi bước tiếp theo, người hỏi xác nhận bằng một từ ngắn và để lửng."
+ ],
+ "inserts": "it",
+ "zoom": "it",
+ "heads": "khong",
+ "dur": 43.17,
+ "shot": 3.08,
+ "look": {
+  "color": "#FFFFFF",
+  "box": "#000000",
+  "pos": "giua",
+  "size": "vua",
+  "upper": true,
+  "words": 3
+ }
+}
